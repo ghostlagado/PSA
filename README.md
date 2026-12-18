@@ -1,5 +1,9 @@
 # PSA — Password Strength Analyzer
 
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-ESM-339933?logo=nodedotjs&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 Analisador de força de senhas com interface de terminal. O PSA verifica características da senha, calcula uma pontuação de força e apresenta estimativas teóricas de resistência a ataques de força bruta.
 
 O projeto possui duas implementações independentes: **Python** e **Node.js**.
@@ -82,10 +86,8 @@ PSA/
    ```
 3. Execute:
    ```bash
-   npm start
+   node main.js
    ```
-
-> A implementação Node.js atualmente não declara um script `start` no `package.json`. Para executá-la diretamente, use `node main.js`.
 
 ## Critérios de avaliação
 
