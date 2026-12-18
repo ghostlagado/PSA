@@ -221,3 +221,53 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Sistemas e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+coverage/
+*.tsbuildinfo
+
+# C / Compilação
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+c/psa
+c/bin/
+c/obj/
