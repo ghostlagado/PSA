@@ -1,3 +1,6 @@
+from subprocess import run
+from os import name
+
 MIN_LENGTH = 8 # Definir o tamanho minimo de senha
 
 UNITS = [
@@ -22,6 +25,8 @@ SCENARIO_LABELS = {
     "offline_fast_hash": "Offline (fast hash)",
 }
 
+EXIT_WORDS = ["sair", "não", "exit", "n", "no", "quit", "q"]
+
 def make_result(
         score: int = 0, level: str = None, 
         is_strong: bool = False, 
@@ -36,3 +41,6 @@ def make_result(
         "reasons": reasons if reasons is not None else [],
         "brute_force": brute_force if brute_force is not None else {},
     }
+
+def clear():
+    run("cls" if name == "nt" else "clear", shell=True)
